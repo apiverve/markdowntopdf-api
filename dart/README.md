@@ -1,6 +1,6 @@
 # Markdown to PDF API - Dart/Flutter Client
 
-Markdown to PDF is a PDF generator API that converts markdown text into professionally formatted PDF documents and returns a temporary download URL for each file. Paid plans can set the paper size, orientation and margins, style the document with their own CSS, and print a header and footer with page numbers on every page.
+Markdown to PDF is a PDF generator API that converts markdown text into professionally formatted PDF documents, with a clean default stylesheet (sans-serif text, bordered tables, shaded code blocks), and returns a temporary download URL for each file. Paid plans can set the paper size, orientation and margins, style the document with their own CSS, and print a header and footer with page numbers on every page.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_markdowntopdf.svg)](https://pub.dev/packages/apiverve_markdowntopdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_markdowntopdf: ^1.2.6
+  apiverve_markdowntopdf: ^1.2.7
 ```
 
 Then run:

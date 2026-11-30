@@ -56,7 +56,7 @@ final _formatPatterns = {
 /// * [marginRight] - The right margin in inches [min: 0, max: 4]
 /// * [marginBottom] - The bottom margin in inches [min: 0, max: 4]
 /// * [marginLeft] - The left margin in inches [min: 0, max: 4]
-/// * [css] - Stylesheet applied to the rendered markdown, e.g. body { font-family: Georgia, serif } table { border-collapse: collapse } [maxLength: 100000]
+/// * [css] - Stylesheet applied after the default one, so its rules win, e.g. body { font-family: Georgia, serif } table { border-collapse: collapse } [maxLength: 100000]
 /// * [headerTemplate] - HTML printed at the top of every page. Spans with class pageNumber, totalPages, date or title are filled in. Use inline styles with a font-size (Chromium defaults to a tiny font) and leave room with marginTop
 /// * [footerTemplate] - HTML printed at the bottom of every page, with the same placeholders as headerTemplate, e.g. <span class="pageNumber"></span> of <span class="totalPages"></span>
 class MarkdowntopdfClient {
