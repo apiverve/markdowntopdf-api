@@ -53,7 +53,7 @@ namespace APIVerve.API.MarkdowntoPDF
         public double? MarginLeft { get; set; }
 
         /// <summary>
-        /// Stylesheet applied to the rendered markdown, e.g. body { font-family: Georgia, serif } table { border-collapse: collapse }
+        /// Stylesheet applied after the default one, so its rules win, e.g. body { font-family: Georgia, serif } table { border-collapse: collapse }
         /// </summary>
         [JsonProperty("css")]
         public string Css { get; set; }
