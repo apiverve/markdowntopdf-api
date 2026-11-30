@@ -3,10 +3,11 @@ info:
   title: Markdown to PDF
   description: >-
     Markdown to PDF is a PDF generator API that converts markdown text into
-    professionally formatted PDF documents and returns a temporary download URL
-    for each file. Paid plans can set the paper size, orientation and margins,
-    style the document with their own CSS, and print a header and footer with
-    page numbers on every page.
+    professionally formatted PDF documents, with a clean default stylesheet
+    (sans-serif text, bordered tables, shaded code blocks), and returns a
+    temporary download URL for each file. Paid plans can set the paper size,
+    orientation and margins, style the document with their own CSS, and print a
+    header and footer with page numbers on every page.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -95,9 +96,9 @@ paths:
                 css:
                   type: string
                   description: >-
-                    Stylesheet applied to the rendered markdown, e.g. body {
-                    font-family: Georgia, serif } table { border-collapse:
-                    collapse }
+                    Stylesheet applied after the default one, so its rules win,
+                    e.g. body { font-family: Georgia, serif } table {
+                    border-collapse: collapse }
                 headerTemplate:
                   type: string
                   description: >-
